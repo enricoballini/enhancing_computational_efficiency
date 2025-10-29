@@ -1,0 +1,1 @@
+The code is designed to run on HP5 and should be run using ./eni_venv/caseenicut/run_all.sh
